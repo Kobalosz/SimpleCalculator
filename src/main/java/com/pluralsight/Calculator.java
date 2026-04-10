@@ -16,7 +16,7 @@ public class Calculator {
         System.out.println("Type another number, and then press Enter");
         num2 = Double.parseDouble(console.nextLine());
 
-        // I know we haven't gotten over it yet, but here I'll prompt the user for switch case options for more functionality
+        // I know we haven't gone over it yet, but here I'll prompt the user for switch case options for more functionality
         System.out.println("Choose an option from the following list:");
         System.out.println("\ta - Add");
         System.out.println("\ts - Subtract");
@@ -40,7 +40,7 @@ public class Calculator {
                 break;
         }
 
-        // After learing about the buffering and clearing the stream, I decided to add this last bit just to familiarize myself with the idea of clearing the streams like this
+        // After learning about the buffering of streams, I decided to add this last bit just to familiarize myself with the idea of clearing the streams like this
         System.out.print("Press any key to close the Calculator console app...");
         console.nextLine();
     }
